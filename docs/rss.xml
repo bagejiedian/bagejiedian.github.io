@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>八哥的博客</title><link>https://bagejiedian.github.io</link><description>我是八哥，分享网络知识的科技博主</description><copyright>八哥的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/137091274?v=4&amp;size=64</url><title>avatar</title><link>https://bagejiedian.github.io</link></image><lastBuildDate>Sun, 29 Nov 2026 03:18:20 +0000</lastBuildDate><managingEditor>八哥的博客</managingEditor><ttl>60</ttl><webMaster>八哥的博客</webMaster><item><title>2026年vps黑五大促 8家热门服务器 购买攻略</title><link>https://bagejiedian.github.io/post/2026-nian-vps-hei-wu-da-cu-%208-jia-re-men-fu-wu-qi-%20-gou-mai-gong-lve.html</link><description>1. CloudCone｜美国
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>八哥的博客</title><link>https://bagejiedian.github.io</link><description>我是八哥，分享网络知识的科技博主</description><copyright>八哥的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/137091274?v=4&amp;size=64</url><title>avatar</title><link>https://bagejiedian.github.io</link></image><lastBuildDate>Sun, 29 Nov 2026 03:20:59 +0000</lastBuildDate><managingEditor>八哥的博客</managingEditor><ttl>60</ttl><webMaster>八哥的博客</webMaster><item><title>2026年vps黑五大促 8家热门服务器 购买攻略</title><link>https://bagejiedian.github.io/post/2026-nian-vps-hei-wu-da-cu-%208-jia-re-men-fu-wu-qi-%20-gou-mai-gong-lve.html</link><description>1. CloudCone｜美国
 https://app.cloudcone.com/?ref=14934
 ✅亮点：按时计费，关机只收硬盘 IP 费，弹性强，支持支付宝，KVM，1G 口带宽，适合随时开关机测试
 ❌短板：普通线路，无高端 CN2，国内访问波动大，超售比较明显
@@ -548,7 +548,12 @@ apt-get update -y &amp;&amp; apt-get install curl -y
 ```
 3.选择证书方式和域名
 trojan安装完成，提示重启trojan成功后，选择证书方式：Let’s Encrypt证书，输入注册的域名，可使用二级域名。</description><guid isPermaLink="true">https://bagejiedian.github.io/post/2025-yi-jian-da-jian-Clash-Trojan-jie-dian-%20-wu-xu-ding-yue-lian-jie-zhuan-huan-%20v2r-ye-ke-yi-shi-yong.html</guid><pubDate>Sat, 19 Sep 2026 03:07:07 +0000</pubDate></item><item><title>2025一键搭建Marzban科学上网面板 支持多种协议 避免暴漏服务器信息 更加安全</title><link>https://bagejiedian.github.io/post/2025-yi-jian-da-jian-Marzban-ke-xue-shang-wang-mian-ban-%20-zhi-chi-duo-zhong-xie-yi-%20-bi-mian-bao-lou-fu-wu-qi-xin-xi-%20-geng-jia-an-quan.html</link><description>1.购买服务器
-
+丽莎主机 双ISP  2天可退 https://lisahost.com/aff.php?aff=1461
+CloudCone价格便宜  SC2按时计费 https://app.cloudcone.com/?ref=14934
+BandwagonHost(搬瓦工）三网优化 30天可退款 https://bandwagonhost.com/aff.php?
+六六云服 双ISP 2天可退  https://666clouds.com/aff.php?aff=1128
+vultr按时计费 https://www.vultr.com/?ref=9580630
+狗云 https://www.dogyun.com/?ref=bage13
  2、解析域名
 cloudflare.com
 
