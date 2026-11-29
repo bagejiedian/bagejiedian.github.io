@@ -1,8 +1,9 @@
 1、购买vps
-六六云服原生ip
-https://666clouds.com/aff.php?aff=1128
-vultr云服按时计费
-https://www.vultr.com/?ref=9580630
+CloudCone价格便宜  SC2按时计费 https://app.cloudcone.com/?ref=14934
+BandwagonHost(搬瓦工）三网优化 30天可退款 https://bandwagonhost.com/aff.php?
+丽莎主机 双ISP  https://lisahost.com/aff.php?aff=1461
+六六云服 双ISP https://666clouds.com/aff.php?aff=1128
+vultr按时计费 https://www.vultr.com/?ref=9580630
 2、
 购买域名
 解析域名dash.cloudflare.com
