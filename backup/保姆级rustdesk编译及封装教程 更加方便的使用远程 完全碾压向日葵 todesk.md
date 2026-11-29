@@ -1,3 +1,8 @@
+CloudCone价格便宜  SC2按时计费 https://app.cloudcone.com/?ref=14934
+BandwagonHost(搬瓦工）三网优化 30天可退款 https://bandwagonhost.com/aff.php?
+丽莎主机 双ISP  2天可退 https://lisahost.com/aff.php?aff=1461
+六六云服 双ISP 2天可退  https://666clouds.com/aff.php?aff=1128
+vultr按时计费 https://www.vultr.com/?ref=9580630
 编译Rustdesk客户端
 一、fork Rustdesk的客户端的项目
 https://github.com/rustdesk/rustdesk
