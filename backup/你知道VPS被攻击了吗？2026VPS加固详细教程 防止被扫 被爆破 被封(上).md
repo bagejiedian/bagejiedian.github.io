@@ -1,3 +1,9 @@
+VPS推荐
+CloudCone价格便宜  SC2按时计费 https://app.cloudcone.com/?ref=14934
+BandwagonHost(搬瓦工）三网优化 30天可退款 https://bandwagonhost.com/aff.php?
+六六云服 双ISP 2天可退  https://666clouds.com/aff.php?aff=1128
+丽莎主机 双ISP  2天可退 https://lisahost.com/aff.php?aff=1461
+
 第一步：检查vps
 1.查看ip有没有被攻击
 ```PYTHON
