@@ -1,9 +1,9 @@
 1、购买vps 
-丽莎主机 原生ip 48小时可退
-https://lisahost.com/aff.php?aff=1461
-六六云服 原生ip 48小时可退
-https://666clouds.com/aff.php?aff=1128
-https://www.vultr.com/?ref=9580630
+CloudCone价格便宜  SC2按时计费 https://app.cloudcone.com/?ref=14934
+BandwagonHost(搬瓦工）三网优化 30天可退款 https://bandwagonhost.com/aff.php?
+丽莎主机 双ISP  https://lisahost.com/aff.php?aff=1461
+六六云服 双ISP https://666clouds.com/aff.php?aff=1128
+vultr按时计费 https://www.vultr.com/?ref=9580630
 
 2、域名解析
 www.cloudflare.com
