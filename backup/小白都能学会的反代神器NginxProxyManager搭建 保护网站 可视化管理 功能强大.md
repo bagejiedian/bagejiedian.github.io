@@ -1,8 +1,11 @@
 项目地址：
 https://nginxproxymanager.com
 1，vps一台
-莱卡云（性价比高）24小时全额退 3天内按已使用天数折算
-https://www.lcayun.com/aff/BOWLAKCX
+CloudCone（CC）价格便宜  SC2可以按小时计费实时退款
+https://app.cloudcone.com/?ref=14934
+
+BandwagonHost(搬瓦工）三网优化 超稳定 速度超快 30天可退款
+https://bandwagonhost.com/aff.php?aff=75423
 丽莎主机 原生ip 48小时可退
 https://lisahost.com/aff.php?aff=1461
 六六云服 原生ip 48小时可退
