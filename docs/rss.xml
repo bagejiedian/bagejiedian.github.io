@@ -1,5 +1,43 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>八哥的博客</title><link>https://bagejiedian.github.io</link><description>我是八哥，分享网络知识的科技博主</description><copyright>八哥的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/137091274?v=4&amp;size=64</url><title>avatar</title><link>https://bagejiedian.github.io</link></image><lastBuildDate>Sun, 29 Nov 2026 22:21:34 +0000</lastBuildDate><managingEditor>八哥的博客</managingEditor><ttl>60</ttl><webMaster>八哥的博客</webMaster><item><title>2026年vps黑五大促 8家热门服务器 购买攻略</title><link>https://bagejiedian.github.io/post/2026-nian-vps-hei-wu-da-cu-%208-jia-re-men-fu-wu-qi-%20-gou-mai-gong-lve.html</link><description>1. CloudCone｜美国
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>八哥的博客</title><link>https://bagejiedian.github.io</link><description>我是八哥，分享网络知识的科技博主</description><copyright>八哥的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/137091274?v=4&amp;size=64</url><title>avatar</title><link>https://bagejiedian.github.io</link></image><lastBuildDate>Wed, 02 Dec 2026 09:54:46 +0000</lastBuildDate><managingEditor>八哥的博客</managingEditor><ttl>60</ttl><webMaster>八哥的博客</webMaster><item><title>VPS买前测试 购买PVS避坑指南</title><link>https://bagejiedian.github.io/post/VPS-mai-qian-ce-shi-%20-gou-mai-PVS-bi-keng-zhi-nan.html</link><description>一：准备工作下载工具
+1、下载FinalShell（连接vps）
+https://www.hostbuf.com
+2、下载代理软件：各平台客户端
+Windows/MacOS（v2rayN）：https://github.com/2dust/v2rayNG
+Android（v2rayNG）：https://github.com/2dust/v2rayNG/releases/tag/1.8.5
+-----------------------：https://github.com/2dust/v2rayNG/releases/tag/1.10.18
+Hysteria2节点（NekoBox）：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
+MacOS/Windows（Clash Verge） ：https://github.com/clash-verge-rev/clash-verge-rev/releases
+IOS（shadowrocket）：https://apps.apple.com/app/shadowrocket/id932747118
+苹果 电脑/手机 小火箭
+美区apple ID获取：
+https://acclwp.acceboy.com/
+优惠码：BAGE88
+
+二：测试云服
+官网测试IP：https://lg-rstn.us.cloudc.one
+测试IP ping IP
+https://www.itdog.cn
+
+IP类型检测
+https://www.iping.cc
+https://ping0.cc/
+
+三：购买云服
+
+四：FinalShell连接vps
+
+1、Debian / Ubuntu 系统安装 sudo curl 必要的运行环境
+```PYTHON
+apt update &amp;&amp; apt install -y sudo curl
+```
+五、安装 3X - UI 面板 搭建节点
+```PYTHON
+bash &lt;(curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.sh) v3.7.0
+```
+六：导入节点测试
+
+。</description><guid isPermaLink="true">https://bagejiedian.github.io/post/VPS-mai-qian-ce-shi-%20-gou-mai-PVS-bi-keng-zhi-nan.html</guid><pubDate>Wed, 02 Dec 2026 09:54:02 +0000</pubDate></item><item><title>2026年vps黑五大促 8家热门服务器 购买攻略</title><link>https://bagejiedian.github.io/post/2026-nian-vps-hei-wu-da-cu-%208-jia-re-men-fu-wu-qi-%20-gou-mai-gong-lve.html</link><description>1. CloudCone｜美国
 https://app.cloudcone.com/?ref=14934
 ✅亮点：按时计费，关机只收硬盘 IP 费，弹性强，支持支付宝，KVM，1G 口带宽，适合随时开关机测试
 ❌短板：普通线路，无高端 CN2，国内访问波动大，超售比较明显
