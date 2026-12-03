@@ -14,13 +14,18 @@ https://acclwp.acceboy.com/
 优惠码：BAGE88
 
 二：测试云服
-官网测试IP：https://lg-rstn.us.cloudc.one
-测试IP ping IP
-https://www.itdog.cn
+官网测试IP：
+CloudCone（CC）：https://lg-rstn.us.cloudc.one
+RackNerd：https://lg-rstn.us.cloudc.one
+Dedirock：https://la1.lg.dedirock.com
 
 IP类型检测
+https://ippure.com
 https://www.iping.cc
-https://ping0.cc/
+https://ping0.cc
+
+测试IP ping IP
+https://www.itdog.cn
 
 三：购买云服
 

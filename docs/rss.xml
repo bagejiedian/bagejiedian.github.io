@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>八哥的博客</title><link>https://bagejiedian.github.io</link><description>我是八哥，分享网络知识的科技博主</description><copyright>八哥的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/137091274?v=4&amp;size=64</url><title>avatar</title><link>https://bagejiedian.github.io</link></image><lastBuildDate>Wed, 02 Dec 2026 09:54:46 +0000</lastBuildDate><managingEditor>八哥的博客</managingEditor><ttl>60</ttl><webMaster>八哥的博客</webMaster><item><title>VPS买前测试 购买PVS避坑指南</title><link>https://bagejiedian.github.io/post/VPS-mai-qian-ce-shi-%20-gou-mai-PVS-bi-keng-zhi-nan.html</link><description>一：准备工作下载工具
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>八哥的博客</title><link>https://bagejiedian.github.io</link><description>我是八哥，分享网络知识的科技博主</description><copyright>八哥的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/137091274?v=4&amp;size=64</url><title>avatar</title><link>https://bagejiedian.github.io</link></image><lastBuildDate>Thu, 03 Dec 2026 03:12:10 +0000</lastBuildDate><managingEditor>八哥的博客</managingEditor><ttl>60</ttl><webMaster>八哥的博客</webMaster><item><title>VPS买前测试 购买PVS避坑指南</title><link>https://bagejiedian.github.io/post/VPS-mai-qian-ce-shi-%20-gou-mai-PVS-bi-keng-zhi-nan.html</link><description>一：准备工作下载工具
 1、下载FinalShell（连接vps）
 https://www.hostbuf.com
 2、下载代理软件：各平台客户端
@@ -15,13 +15,18 @@ https://acclwp.acceboy.com/
 优惠码：BAGE88
 
 二：测试云服
-官网测试IP：https://lg-rstn.us.cloudc.one
-测试IP ping IP
-https://www.itdog.cn
+官网测试IP：
+CloudCone（CC）：https://lg-rstn.us.cloudc.one
+RackNerd：https://lg-rstn.us.cloudc.one
+Dedirock：https://la1.lg.dedirock.com
 
 IP类型检测
+https://ippure.com
 https://www.iping.cc
-https://ping0.cc/
+https://ping0.cc
+
+测试IP ping IP
+https://www.itdog.cn
 
 三：购买云服
 
