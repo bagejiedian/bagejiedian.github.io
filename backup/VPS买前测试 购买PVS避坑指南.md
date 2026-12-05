@@ -18,6 +18,10 @@ https://acclwp.acceboy.com/
 CloudCone（CC）：https://lg-rstn.us.cloudc.one
 RackNerd：https://lg-rstn.us.cloudc.one
 Dedirock：https://la1.lg.dedirock.com
+GreenCloudVPS（绿云）：https://greencloudvps.com/data-centers.php
+RAKsmart：https://cn.raksmart.com/ddos/global.html
+DMIT（大妈）：https://lg.dmit.sh/
+GoMami （狗妈）：https://lg.gomami.io/
 
 IP类型检测
 https://ippure.com
